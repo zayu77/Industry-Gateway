@@ -1,0 +1,38 @@
+# Keil build outputs
+Objects/
+Listings/
+*.axf
+*.hex
+*.bin
+*.elf
+*.map
+*.lst
+*.o
+*.obj
+*.d
+*.crf
+*.lnp
+*.sct
+*.htm
+*.html
+*.dep
+*.iex
+*.log
+
+# Keil user/local files
+*.uvguix*
+*.uvgui*
+*.uvoptx
+*.bak
+*.plg
+DebugConfig/
+EventRecorderStub.scvd
+
+# Editor/local files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local secrets
+User/app_secret.h
